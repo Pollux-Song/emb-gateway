@@ -5,3 +5,6 @@ gateway_sim
 test_core
 cloud/data.db
 __pycache__/
+
+lab01-bitops/explore
+lab01-bitops/test_bitops
